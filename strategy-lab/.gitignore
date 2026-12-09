@@ -1,0 +1,3 @@
+data/
+results_*.csv
+__pycache__/
