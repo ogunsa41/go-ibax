@@ -51,12 +51,16 @@ Kazancının kaynağı "çöküşlerden uzak durmak"tır. Yatay piyasalarda (202
   Bunu azaltan şey: trend takibi kripto ve diğer piyasalarda akademik olarak belgelenmiş bir etki ve sistem her coinde ayrı ayrı çalışıyor.
 - Backtest gerçek emir defteri derinliğini modellemiyor.
 
+## Denetim
+Sistemin kendi denetimi için bkz. [AUDIT.md](AUDIT.md): mekanizma gerçek, ama rakamlar iyimser ve istatistiksel olarak kanıtlanmış değil.
+
 ## Çalıştırma
 ```bash
 python3 fetch.py 1D 2019-01-01 BTC_USDT ETH_USDT SOL_USDT ...   # günlük veri
-python3 fetch.py 4h 2021-01-01 BTC_USDT ETH_USDT SOL_USDT       # 4h veri
+python3 fetch.py 4h 2021-01-01 BTC_USDT ETH_USDT SOL_USDT XRP_USDT ADA_USDT LINK_USDT LTC_USDT DOGE_USDT AVAX_USDT DOT_USDT
 python3 run_all.py      # 12 stratejinin walk-forward karşılaştırması
 python3 system.py       # reddedilen rotasyon sistemi (karşılaştırma için)
 python3 system4h.py     # seçilen sistem + güncel skorlar
+python3 audit.py        # denetim testleri (önce diğer 7 coinin 4h verisini çekin)
 ```
 Önerilen yol: gerçek para koymadan önce birkaç ay **kağıt üzerinde (paper trading)** takip edin.
