@@ -62,5 +62,6 @@ python3 run_all.py      # 12 stratejinin walk-forward karşılaştırması
 python3 system.py       # reddedilen rotasyon sistemi (karşılaştırma için)
 python3 system4h.py     # seçilen sistem + güncel skorlar
 python3 audit.py        # denetim testleri (önce diğer 7 coinin 4h verisini çekin)
+python3 signals.py      # paneldeki güncel LONG/SHORT sinyallerini signals.json olarak yazar
 ```
 Önerilen yol: gerçek para koymadan önce birkaç ay **kağıt üzerinde (paper trading)** takip edin.
