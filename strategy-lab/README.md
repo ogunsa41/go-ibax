@@ -63,5 +63,6 @@ python3 system.py       # reddedilen rotasyon sistemi (karşılaştırma için)
 python3 system4h.py     # seçilen sistem + güncel skorlar
 python3 audit.py        # denetim testleri (önce diğer 7 coinin 4h verisini çekin)
 python3 signals.py      # paneldeki güncel LONG/SHORT sinyallerini signals.json olarak yazar
+python3 panel_signals.py out.json   # CRT panelindeki 12 coin için "Haber beklentisi" (Binance spot verisi)
 ```
 Önerilen yol: gerçek para koymadan önce birkaç ay **kağıt üzerinde (paper trading)** takip edin.
